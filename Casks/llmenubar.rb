@@ -1,6 +1,6 @@
 cask "llmenubar" do
-  version "0.0.12"
-  sha256 "d71451904344fdb99f88d9cf545b1e840dbad9a138a4f9aab03e0508613dd194"
+  version "0.0.13"
+  sha256 "30cdc8db3fb6d76c9da6f9bc4cee1cc4672eb4ea2afd3b487e9d68be5da52eb6"
 
   url "https://github.com/jiiim/llmenubar/releases/download/v#{version}/LLMenuBar-v#{version}-arm64.dmg"
   name "LLMenuBar"
