@@ -1,6 +1,6 @@
 cask "ds-menu-bar" do
-  version "0.0.16"
-  sha256 "e268c62e8dd0f9edba67baa68f686d56642a4f3a666a3b87afe6aef13c67d571"
+  version "0.0.18"
+  sha256 "47c36b40d5ffc9d2d077fd14a5cb40359e9d277192e9846beade4f5fab424eb5"
 
   url "https://github.com/jiiim/ds-menu-bar/releases/download/v#{version}/DS-Menu-Bar-v#{version}-arm64.dmg"
   name "DS Menu Bar"
